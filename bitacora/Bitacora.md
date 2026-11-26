@@ -539,15 +539,71 @@ no con mediciones experimentales del prototipo.
   solucionado guardando correctamente el código
   desde Visual Studio Code.
 
-### Actividades pendientes
+## 26/11/2026 — Integración, documentación y validación del prototipo
 
-- Confirmar los componentes electrónicos con Felipe.
-- Verificar soldaduras y conexiones.
-- Validar el firmware en el ESP32 físico.
-- Comprobar la frecuencia real de muestreo.
-- Incorporar almacenamiento microSD.
-- Incorporar registros crudos originales.
-- Realizar experimentos de calibración.
-- Obtener datos y gráficas experimentales.
-- Integrar el informe y diagrama de Leandro.
-- Preparar la presentación final.
+### Participación de los integrantes
+
+#### Felipe Jeremias Aramendiz Collaguazo
+- Ensamblaje físico del prototipo de navegación inercial.
+- Identificación y confirmación de los componentes electrónicos disponibles.
+- Preparación de las conexiones entre el ESP32, los sensores y el módulo de almacenamiento.
+- Coordinación con el equipo de programación para compatibilizar las conexiones físicas con el firmware.
+
+#### Leandro David Castro Paredes
+- Elaboración y organización del informe técnico del proyecto.
+- Desarrollo de la documentación correspondiente al sistema electrónico.
+- Participación en el diseño del diagrama de conexiones.
+- Organización de la metodología experimental y de las evidencias necesarias para el informe.
+- Documentación de las limitaciones del prototipo y de las pruebas pendientes.
+
+#### Adrian Paul Cedeño Guerrero
+- Desarrollo y compilación del firmware del ESP32.
+- Verificación de los programas de procesamiento de datos en Python.
+- Publicación del código fuente y documentación en GitHub.
+- Elaboración del circuito virtual preliminar en Wokwi.
+- Diagnóstico de errores de comunicación serial.
+- Carga exitosa del programa de escaneo I2C al ESP32 físico.
+
+#### Nikolai Gabriel Ortega Chugchilan
+- Participación en el desarrollo del software de navegación inercial.
+- Organización de la estructura del proyecto y del repositorio.
+- Coordinación de las actividades técnicas del equipo.
+- Desarrollo de la metodología de procesamiento e integración numérica.
+- Planificación de las etapas de integración entre hardware y software.
+
+### Avances técnicos
+
+- Compilación exitosa de los tres programas del ESP32.
+- Verificación de sintaxis de los cuatro programas de Python.
+- Prueba matemática preliminar de los métodos de Euler y trapecios.
+- Publicación de los archivos del proyecto en GitHub.
+- Construcción preliminar del circuito virtual en Wokwi.
+- Arranque exitoso del ESP32 virtual.
+- Carga y verificación exitosa del escáner I2C en el ESP32 físico mediante el puerto COM6.
+
+### Dificultades encontradas
+
+- Error inicial de sincronización durante la carga del firmware.
+- Diferencias entre los identificadores de pines de las placas virtuales.
+- Falta de disponibilidad del BMP280 como componente estándar en Wokwi.
+- Integración física de los componentes todavía en desarrollo.
+
+### Soluciones aplicadas
+
+- Diagnóstico de la comunicación USB y serial.
+- Corrección de los identificadores de los GPIO en el diagrama virtual.
+- Utilización provisional del BMP180 como representación del sensor de presión en Wokwi.
+- Carga exitosa del firmware de escaneo I2C, con verificación de los datos escritos en la memoria del ESP32.
+
+### Actividades pendientes y responsables
+
+| Actividad | Responsables |
+| --- | --- |
+| Finalización del ensamblaje físico | Felipe y Adrian |
+| Verificación de conexiones eléctricas | Felipe y Nikolai |
+| Diagrama electrónico definitivo | Leandro y Felipe |
+| Validación y calibración de sensores | Adrian y Nikolai |
+| Documentación de resultados experimentales | Leandro y Adrian |
+| Análisis de errores numéricos | Nikolai y Leandro |
+| Realización de pruebas experimentales | Todos los integrantes |
+| Revisión final del informe y repositorio | Todos l
