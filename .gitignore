@@ -1,0 +1,29 @@
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos de compilacion Arduino
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# Configuraciones locales
+.vscode/
+.idea/
+.env
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
